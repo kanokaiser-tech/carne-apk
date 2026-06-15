@@ -67,6 +67,14 @@ public class MainActivity extends AppCompatActivity {
         // WhatsApp
         webView.setWebViewClient(new WebViewClient() {
             @Override
+            public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
+                swipeRefresh.setRefreshing(true);
+            }
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                swipeRefresh.setRefreshing(false);
+            }
+            @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 String url = request.getUrl().toString();
                 if (url.contains("wa.me") || url.contains("whatsapp.com")) {
