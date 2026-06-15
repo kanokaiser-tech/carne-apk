@@ -1,4 +1,4 @@
-# Kano Carnes - APK Android
+# Carnes a Domicilio - APK Android
 
 APK WebView para la tienda de carne a domicilio.
 
